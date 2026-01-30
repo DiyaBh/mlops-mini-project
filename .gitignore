@@ -1,2 +1,4 @@
 firebasekey.json
 *.json
+data/*.csv
+data/*.zip
